@@ -6,6 +6,8 @@
 
 Describe a snack. Make it a fighter. Throw a boomerang at your friends. **Codex turns your words into fighters and arenas.** Phones become controllers, and the first snack to three round wins takes the podium.
 
+[**Quick fight on one keyboard ↗**](https://18-139-127-128.sslip.io/arcade/prompt-fu/play/) · [**All games ↗**](https://18-139-127-128.sslip.io/arcade/)
+
 [**Play Prompt Fu ↗**](https://prompt-fu-arena.gpyes44.chatgpt.site) · [**Slides ↗**](https://collaboration95.github.io/prompt-fu/slides.html) · [**Architecture ↗**](https://collaboration95.github.io/prompt-fu/architecture.html)
 
 ![Prompt Fu, with Vock, Donny, Shari and Greg](docs/slides/01.jpg)
